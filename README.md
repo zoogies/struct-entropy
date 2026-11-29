@@ -8,7 +8,11 @@ A data obfuscation anti-cheat for Unity DOTS, presented at DEF CON 34.
 
 Struct Entropy is a Unity 6 DOTS ILPP pass that relocates fields between co-lifetimed `IComponentData` structs. This effectively obfuscates interesting game data, and breaks AOB and stable struct offset assumptions.
 
-You can read the slides from DEF CON 34 [here](./DC34%20-%20Struct%20Entropy.pdf), and I'll try to remember to add a link to the recording here if it ever goes up.
+You can read the slides from DEF CON 34 [here](./DC34%20-%20Struct%20Entropy.pdf), or watch the recording by clicking the image below!
+
+[![Watch the video](https://img.youtube.com/vi/n1gt6lfv2YE/0.jpg)](https://youtu.be/n1gt6lfv2YE)
+<br>
+<sub>Watch on YouTube: <a href="https://youtu.be/n1gt6lfv2YE">DEF CON 34 - Breaking Memory Hacks with Field Relocation</a></sub>
 
 ## Installing
 
